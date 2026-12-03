@@ -1,0 +1,47 @@
+name: Portal Demo
+
+# Seleccionable por consola con -Denvironment=INT o -Denvironment=PRE
+environments:
+  - name: INT
+    urls:
+      demo: https://www.saucedemo.com/
+
+  - name: PRE
+    urls:
+      demo: https://www.saucedemo.com/
+
+# Dispositivos/navegadores. Usa el marcado con default: true (o -Ddevice=FirefoxLocal)
+devices:
+  - name: ChromeLocal
+    type: chrome
+    remote: false
+    default: true
+    timeouts:
+      pageLoadTimeout: 30000
+      implicitTimeout: 5000
+      shortTime: 5000
+      longTime: 15000
+    arguments:
+      - "--start-maximized"
+      - "--remote-allow-origins=*"
+      # - "--headless=new"
+
+  - name: FirefoxLocal
+    type: firefox
+    remote: false
+    default: false
+    timeouts:
+      pageLoadTimeout: 30000
+      implicitTimeout: 5000
+      shortTime: 5000
+      longTime: 15000
+
+  - name: EdgeLocal
+    type: edge
+    remote: false
+    default: false
+    timeouts:
+      pageLoadTimeout: 30000
+      implicitTimeout: 5000
+      shortTime: 5000
+      longTime: 15000
