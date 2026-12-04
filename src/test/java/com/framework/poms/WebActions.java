@@ -19,11 +19,6 @@ public class WebActions {
         this.driver = driver;
     }
 
-    public void openUrl(String url) {
-        log.info("Navegando a: {}", url);
-        driver.get(url);
-    }
-
     public boolean waitForVisibilityOf(By locator, int timeoutSeconds) {
         try {
             WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds));
